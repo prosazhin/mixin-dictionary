@@ -90,7 +90,11 @@
   },
   "overrides": {
     "brace-expansion": "^5.0.10",
-    "qs": "^6.16.0",
+    "qs": "~6.16.1",
+    "minimatch": "~11.0.5",
+    "@bundled-es-modules/glob": {
+      "glob": "~14.0.6"
+    },
     "flatted": "^3.4.2",
     "fast-uri": "~3.1.9",
     "js-yaml": "^4.3.2",
